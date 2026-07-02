@@ -1,0 +1,1046 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="14.70" multi-file="no" uid="simp36c934cd62d44bd0bbe8674ad657e606" creation-date="11/02/2024 06:47:24">
+  <meta>
+    <name>UMLukol2</name>
+    <authors>Marie Crhaková</authors>
+    <description />
+  </meta>
+  <counters models="1">
+    <entity-names>
+      <counter>
+        <item-type type-id="universal-block" type="Universal Block" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>17</value>
+      </counter>
+      <counter>
+        <item-type type-id="text" type="Text" />
+        <value>12</value>
+      </counter>
+      <counter>
+        <item-type type-id="port" type="Port" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="drawing-shape" type="Simple Shape" />
+        <value>14</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="diagram-description" type="Diagram Description" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="universal-block" type="Universal Block" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type type-id="universal-connector" type="Universal Connector" />
+        <value>19</value>
+      </counter>
+      <counter>
+        <item-type type-id="comment" type="Comment" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type type-id="comment-connector" type="Comment Connector" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>18</value>
+      </counter>
+      <counter>
+        <item-type type-id="text" type="Text" />
+        <value>18</value>
+      </counter>
+      <counter>
+        <item-type type-id="template-parameter" type="Template Parameter" />
+        <value>5</value>
+      </counter>
+      <counter>
+        <item-type type-id="property" type="Property" />
+        <value>94</value>
+      </counter>
+      <counter>
+        <item-type type-id="port" type="Port" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="dependency" type="Dependency" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type type-id="relationship" type="Association" />
+        <value>31</value>
+      </counter>
+      <counter>
+        <item-type type-id="drawing-shape" type="Simple Shape" />
+        <value>27</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.Other.QuickDiagram</type>
+        <value>1</value>
+      </counter>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlObjectDiagram</type>
+        <value>2</value>
+      </counter>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlClassDiagram</type>
+        <value>7</value>
+      </counter>
+    </diagrams>
+    <fields>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.DiagramItems.Fields.OperationField</type>
+        <value>34</value>
+      </counter>
+    </fields>
+  </counters>
+  <alias-groups />
+  <management uid="md-546b03d1ab14486b9c9344f35e54750b" name="" task-id-sequence="0">
+    <working-schedule uid="ws-36853db26c404ff0b15c500f0640dbb3" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+    <persons>
+      <person id="">
+        <first-name>Marie</first-name>
+        <last-name>Crhaková</last-name>
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+        <working-schedule uid="ws-9148e76aa9994ddd8b9acd220a31b06d" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+      </person>
+      <person id="">
+        <first-name>Marie</first-name>
+        <last-name>Crhaková</last-name>
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+        <working-schedule uid="ws-cb1ecebea98b470e8584c6571e4d510a" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+      </person>
+      <person id="">
+        <first-name>Marie</first-name>
+        <last-name>Crhaková</last-name>
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+        <working-schedule uid="ws-7879e3f54100442fac83d0a4d0073b5c" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+      </person>
+      <person id="">
+        <first-name>Marie</first-name>
+        <last-name>Crhaková</last-name>
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+        <working-schedule uid="ws-da2c3f6d504646009b725e63effae0ea" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+      </person>
+      <person id="">
+        <first-name>Marie</first-name>
+        <last-name>Crhaková</last-name>
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+        <working-schedule uid="ws-cff6a26b71fe422e866aea1e798dfe51" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+      </person>
+      <person id="">
+        <first-name>Marie</first-name>
+        <last-name>Crhaková</last-name>
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-05d9fe536f9d420fabf66752289b5181" name="" order-index="-1" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <parameters />
+      <types>
+        <type id="Class:45e6f5235bdb4ffa93bad638a1fa7d6d" name="MujSeznam" class-ref="45e6f5235bdb4ffa93bad638a1fa7d6d" />
+        <type id="Class:0bdadabc0cfb47608828562be413ea52" name="data" class-ref="0bdadabc0cfb47608828562be413ea52" />
+        <type id="Class:0fbeafae0fef42d9add9cc7ec1c3ecb4" name="Uzel" class-ref="0fbeafae0fef42d9add9cc7ec1c3ecb4" />
+        <type id="Class:9400005fa5f2401c8f552a081a7f1596" name="Paket" class-ref="9400005fa5f2401c8f552a081a7f1596" />
+        <type id="int" name="int" />
+        <type id="Class:c0bc92d1f33747e79e14d183061d669b" name="Auto" class-ref="c0bc92d1f33747e79e14d183061d669b" />
+        <type id="int[][]" name="int[][]" />
+        <type id="Class:80e1c775d3a14e45a08d9ab9ca751015" name="Adresar" class-ref="80e1c775d3a14e45a08d9ab9ca751015" />
+        <type id="Class:21c0cf12b3934b4d81ee94c8cd8dfb9a" name="Uzel" class-ref="21c0cf12b3934b4d81ee94c8cd8dfb9a" />
+        <type id="Class:0112d36f73da459cb9cb593d30ae7113" name="Class17" class-ref="0112d36f73da459cb9cb593d30ae7113" />
+        <type id="Class:f94282186d404d5c86d9c74d77461d8d" name="Mapa" class-ref="f94282186d404d5c86d9c74d77461d8d" />
+        <type id="dalsi" name="dalsi" />
+        <type id="boolean" name="boolean" />
+      </types>
+    </custom-types>
+  </types>
+  <items>
+    <item id="c0e855da447f4fc8b92bfa73198dc828" cid="ELEM016" type="text" name="Text12" style-class="Transparent" creation-date="11/02/2024 11:02:26">
+      <style class="Transparent" />
+      <drawing-text>
+        <text>dalsi</text>
+      </drawing-text>
+    </item>
+    <item id="1115ed9a524d443697fad1bd95dc2f30" cid="PROP019" type="property" name="static final int DOPRAVA" owner="3372dac5ea2d4872a95609631eb1404c" creator="" creation-date="12/30/2024 22:44:47" visibility="public" />
+    <item id="13d0b7913a354e58a792085c6fcce580" cid="PROP021" type="property" name="private int pozicePrazdneY" owner="3372dac5ea2d4872a95609631eb1404c" creator="" creation-date="12/30/2024 22:46:24" visibility="private" />
+    <item id="5d6941b107c9484a8e2ed761198c16a0" cid="ELEM013" type="text" name="Text9" style-class="Transparent" creation-date="11/02/2024 08:55:41">
+      <style class="Transparent" />
+      <drawing-text>
+        <text>0...1</text>
+      </drawing-text>
+    </item>
+    <item id="dda7b4ec16a44ac18c9c00156acf72a6" cid="PROP016" type="property" name="static final int NAHORU" owner="3372dac5ea2d4872a95609631eb1404c" creator="" creation-date="12/30/2024 22:44:45" visibility="public" />
+    <item id="9400005fa5f2401c8f552a081a7f1596" cid="C004" type="class" name="Paket" creation-date="11/02/2024 10:55:39" visibility="undefined">
+      <owned-items />
+      <attributes>
+        <attribute id="aa5a2f9ec3eff46c5bd9ba3c64a34ade9518" cid="PROP025" name="data" creation-date="12/30/2024 23:15:05" property-ref="50700693dfa545249d185d9c12b02742" />
+      </attributes>
+      <operations>
+        <operation id="fbc9a37a77024540b0bb2d27a9ddc579" cid="OP014" veid="o05cbfd9aa34a456cbfe6c8fba4f59ef7922" name="getDalsi" creation-date="11/02/2024 10:56:27" type="Paket" type-id="Class:9400005fa5f2401c8f552a081a7f1596" visibility="public" />
+        <operation id="78088f30f1c843faafbaa1cbaa49fec1" cid="OP015" veid="o7d6603379f5b435d8e030119964ede84216" name="setDalsi" creation-date="11/02/2024 10:56:46" type="" type-id="" visibility="public">
+          <parameters>
+            <parameter id="p860e0dbe937b4f94a7f7da142da9b302" name="Paket dalsi" type="" type-id="" creation-date="12/30/2024 20:58:21" />
+          </parameters>
+        </operation>
+        <operation id="o092adcb87fd64ed780092890cc7f4dcf65" cid="OP018" name="getData" creation-date="12/30/2024 20:59:18" type="Paket" type-id="Class:9400005fa5f2401c8f552a081a7f1596" visibility="public" />
+        <operation id="o0ec4151b72624c5a994f576b54186883790" cid="OP019" name="SetData" creation-date="12/30/2024 20:59:22" type="" type-id="" visibility="public">
+          <parameters>
+            <parameter id="pedcb0c395925448d8b285129599d79a3" name="int data" type="" type-id="" creation-date="12/30/2024 20:59:58" />
+          </parameters>
+        </operation>
+        <operation id="o61d390cde3b340b988c7bc3a59b98c55790" cid="OP023" name="public Paket" creation-date="12/30/2024 23:16:15" type="" type-id="" visibility="public">
+          <parameters>
+            <parameter id="p0b116532d20b43dcb4f4b3c1086b3312" name="int data" type="" type-id="" creation-date="12/30/2024 23:16:34" />
+          </parameters>
+        </operation>
+      </operations>
+    </item>
+    <item id="99819c80189b49ae868a0848cc357a51" cid="ELEM013" type="text" name="Text9" style-class="Transparent" creation-date="11/02/2024 08:55:41">
+      <style class="Transparent" />
+      <drawing-text>
+        <text>0...1</text>
+      </drawing-text>
+    </item>
+    <item id="14efbaed0b0143c489bf112c1ab2db1f" cid="PROP008" type="property" owner="85cb21f6495b47f9b9cd1a0c1af5d1e1" creator="" creation-date="11/02/2024 10:58:23" visibility="private" />
+    <item id="d756dff89192465086ee93508261f851" cid="PROP058" type="property" owner="183133084a7249dd95da422ac7de24fe" creator="" creation-date="01/02/2025 12:35:28" visibility="private">
+      <structural-feature type="Uzel" type-id="Class:0fbeafae0fef42d9add9cc7ec1c3ecb4" />
+    </item>
+    <item id="50700693dfa545249d185d9c12b02742" cid="PROP025" type="property" name="data" owner="9400005fa5f2401c8f552a081a7f1596" creator="" creation-date="12/30/2024 23:15:05" visibility="private">
+      <structural-feature type="int" type-id="int" />
+    </item>
+    <item id="7089b55173604da6b74f97a6934254b2" cid="PROP017" type="property" name="static final int DOLU" owner="3372dac5ea2d4872a95609631eb1404c" creator="" creation-date="12/30/2024 22:44:45" visibility="public" />
+    <item id="750c439558ed4811a326030fefadcbe6" cid="PROP054" type="property" owner="22829c9e928b4b46ab24515a924d0d1b" creator="" creation-date="01/02/2025 12:35:07" visibility="private">
+      <structural-feature type="MujSeznam" type-id="Class:45e6f5235bdb4ffa93bad638a1fa7d6d" />
+    </item>
+    <item id="17628124a01b4c4c9928e2503b146e8b" cid="ELEM013" type="text" name="Text9" style-class="Transparent" creation-date="11/02/2024 08:55:41">
+      <style class="Transparent" />
+      <drawing-text>
+        <text>0...1</text>
+      </drawing-text>
+    </item>
+    <item id="3372dac5ea2d4872a95609631eb1404c" cid="C011" type="class" name="HraCisla" creator="" creation-date="12/30/2024 21:16:27" visibility="undefined">
+      <owned-items />
+      <attributes>
+        <attribute id="a79bed86b16f244558d458f44f8d96361414" cid="PROP014" name="data" creation-date="12/30/2024 21:16:50" property-ref="0bdadabc0cfb47608828562be413ea52" />
+        <attribute id="a9a0df5631b6d4d348ae93eabf5382be9269" cid="PROP016" name="static final int NAHORU" creation-date="12/30/2024 22:44:45" property-ref="dda7b4ec16a44ac18c9c00156acf72a6" />
+        <attribute id="adf29a3ce4da249a7a4cea46e69bd3b3d869" cid="PROP017" name="static final int DOLU" creation-date="12/30/2024 22:44:45" property-ref="7089b55173604da6b74f97a6934254b2" />
+        <attribute id="ac7ebbba25d934ed694797109ab89f304470" cid="PROP018" name="static final int DOLEVA" creation-date="12/30/2024 22:44:46" property-ref="04e6b829a0aa4486b0cfd2a0906ee0bb" />
+        <attribute id="a919fda33a7b3403995a572b5ea7aa8b5417" cid="PROP019" name="static final int DOPRAVA" creation-date="12/30/2024 22:44:47" property-ref="1115ed9a524d443697fad1bd95dc2f30" />
+        <attribute id="a7b3856971e5247a4b81efc53a635d8b1300" cid="PROP020" name="private int pozicePrazdneX" creation-date="12/30/2024 22:44:48" property-ref="6e5c773564b84595bfedcd4549df9aa8" />
+        <attribute id="a0cd07c5c01144fcbbfe17e2e63a31c2296" cid="PROP021" name="private int pozicePrazdneY" creation-date="12/30/2024 22:46:24" property-ref="13d0b7913a354e58a792085c6fcce580" />
+      </attributes>
+      <operations>
+        <operation id="o5f89f306a1e54b6889ba9b42c2d19e27316" cid="OP020" name="posun" creation-date="12/30/2024 21:16:53" type="" type-id="" visibility="public">
+          <parameters>
+            <parameter id="p2484d375647b41b090a3ff5195765966" name="int smer" type="" type-id="" creation-date="12/30/2024 21:17:31" />
+          </parameters>
+        </operation>
+      </operations>
+      <source-codes>
+        <source-code language="ActionScript" />
+      </source-codes>
+    </item>
+    <item id="720dad17149147aea5bd5092bd3c0d6f" cid="PROP059" type="property" name="0 .. 1" owner="183133084a7249dd95da422ac7de24fe" creator="" creation-date="01/02/2025 12:35:28" visibility="undefined">
+      <structural-feature multiplicity="dalsi" type="Uzel" type-id="Class:0fbeafae0fef42d9add9cc7ec1c3ecb4" />
+    </item>
+    <item id="f224f628a44b47319c939578ed5973a2" cid="PROP007" type="property" owner="85cb21f6495b47f9b9cd1a0c1af5d1e1" creator="" creation-date="11/02/2024 10:58:23" visibility="private" />
+    <item id="0bdadabc0cfb47608828562be413ea52" cid="PROP014" type="property" name="data" owner="3372dac5ea2d4872a95609631eb1404c" creator="" creation-date="12/30/2024 21:16:50" visibility="private">
+      <style style-name="Custom Style" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" glow-color="#FFFFFF" accuracy="0.9">
+        <text-style type="name" color="#555555" font="Segoe UI;11.25;B" />
+        <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+        <text-style type="text" color="#555555" font="Segoe UI;9.75;" horizontal-alignment="left" />
+        <text-style type="tagged-value" color="#555555" font="Segoe UI;9.75;" />
+        <text-style type="stereotype" color="#555555" font="Segoe UI;9;I" />
+        <background type="solid" colors="#F2F2F2,#F2F2F2" />
+        <border color="#555555" width="2" />
+        <label-connector color="#80000000" dash-style="Dash" />
+        <alternate-styles>
+          <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" glow-color="#FFFFFF" accuracy="0.9">
+            <text-style type="name" color="#E9E9E9" font="Segoe UI;11.25;B" />
+            <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+            <text-style type="text" color="#E9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" />
+            <text-style type="tagged-value" color="#E9E9E9" font="Segoe UI;9.75;" />
+            <text-style type="stereotype" color="#E9E9E9" font="Segoe UI;9;I" />
+            <background type="solid" colors="#203D85,#203D85" />
+            <border color="#203D85" width="2" />
+            <label-connector color="#80000000" dash-style="Dash" />
+          </alternate-style>
+        </alternate-styles>
+      </style>
+      <structural-feature type="int[][]" type-id="int[][]" />
+    </item>
+    <item id="04e6b829a0aa4486b0cfd2a0906ee0bb" cid="PROP018" type="property" name="static final int DOLEVA" owner="3372dac5ea2d4872a95609631eb1404c" creator="" creation-date="12/30/2024 22:44:46" visibility="public" />
+    <item id="09b83d4b2d7a4ed6a473cfe614ee4dc8" cid="ELEM014" type="text" name="Text10" style-class="Transparent" creation-date="11/02/2024 11:02:11">
+      <style class="Transparent" />
+      <drawing-text>
+        <text>0...1</text>
+      </drawing-text>
+    </item>
+    <item id="ed0dd1ce69d347809dd348fb09032bb2" cid="ELEM015" type="text" name="Text11" style-class="Transparent" creation-date="11/02/2024 11:02:19">
+      <style class="Transparent" />
+      <drawing-text>
+        <text>0..1</text>
+      </drawing-text>
+    </item>
+    <item id="6e5c773564b84595bfedcd4549df9aa8" cid="PROP020" type="property" name="private int pozicePrazdneX" owner="3372dac5ea2d4872a95609631eb1404c" creator="" creation-date="12/30/2024 22:44:48" visibility="private" />
+    <item id="1fb3fa5dd3b7441fb8e39e1be9220bb8" cid="PORT001" type="port" name="Port1" owner="088cae4c60604cc08b4b34643a44b4a0" creator="" creation-date="11/02/2024 07:10:22" visibility="undefined">
+      <port />
+    </item>
+    <item id="3e8725d065fd4e749d4a098fff344770" cid="REL002" type="relationship" creation-date="11/02/2024 10:58:23" from="09b83d4b2d7a4ed6a473cfe614ee4dc8" to="ed0dd1ce69d347809dd348fb09032bb2" visibility="package">
+      <owned-items />
+      <relation from="09b83d4b2d7a4ed6a473cfe614ee4dc8" to="ed0dd1ce69d347809dd348fb09032bb2" derived="false">
+        <start-role id="umlar-466c0e56-b491-4c5b-8420-6f8c212a513f" name="" navigability="" association-type="association" visibility="private" property-ref="efd7640203164690a1ec4e28ff14a66c" />
+        <end-role id="umlar-f1622b94-70fe-4c65-9f69-5f81aea95302" name="" navigability="yes" association-type="association" visibility="private" property-ref="701a324ecd4742fcb96acb7399c3e605" />
+      </relation>
+    </item>
+    <item id="4fcd2d2b0ec041adbd42c7f5b43e214d" cid="PROP055" type="property" owner="22829c9e928b4b46ab24515a924d0d1b" creator="" creation-date="01/02/2025 12:35:07" visibility="private">
+      <structural-feature type="Uzel" type-id="Class:0fbeafae0fef42d9add9cc7ec1c3ecb4" />
+    </item>
+  </items>
+  <models>
+    <model id="p225ae432af2e4a0a95b89c5ee5abb93b_696561239" name="Model1" namespace="" order-index="1" expanded="true">
+      <meta>
+        <authors>
+          <author>Marie Crhaková</author>
+        </authors>
+        <description />
+        <creation-date>11/02/2024 06:47:24</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="quick-diagram" id="p8b900d7c19b444f896791246c3c6d91c_884870383" name="QuickDiagram1" order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author>Marie Crhaková</author>
+          </authors>
+          <description />
+          <creation-date>11/02/2024 06:47:24</creation-date>
+          <change-date>11/02/2024 06:50:41</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="cced85cde45c4213974ffc98472fb357" cid="ELEM001" type="universal-connector" creator="" creation-date="11/02/2024 06:49:39" from="e53766cef0c942d3a92996de58e8c8ec" to="c0bc92d1f33747e79e14d183061d669b">
+            <connector end-cap="arrow" />
+          </item>
+          <item id="c0bc92d1f33747e79e14d183061d669b" cid="ELEM002" type="universal-block" name="Auto" creator="" creation-date="11/02/2024 06:49:39" />
+          <item id="e53766cef0c942d3a92996de58e8c8ec" cid="ELEM001" type="universal-block" name="Mapa" creator="" creation-date="11/02/2024 06:49:11" />
+        </abstract-items>
+        <layer id="33bc5bcb0f004ced9451273c0cca85c0" name="Default" visible="true" enabled="true" locked="false">
+          <item id="e53766cef0c942d3a92996de58e8c8ec" iid="e740c73b2b304270bec60619e1889355" creation-date="11/02/2024 06:49:11" order-index="0" type="entity">
+            <layout ax="71" ay="95" awidth="112" aheight="156" x="71" y="95" width="112" height="156" expanded="71,95,112,156" collapsed="71,95,64,36" />
+          </item>
+          <item id="c0bc92d1f33747e79e14d183061d669b" iid="797de6cddff047f89f6a7917b1c9ff5b" creation-date="11/02/2024 06:49:39" order-index="1" type="entity">
+            <layout ax="283" ay="95" awidth="112" aheight="156" x="50" y="50" width="140" height="160" expanded="283,95,112,156" collapsed="0,0,0,0" />
+          </item>
+          <item id="cced85cde45c4213974ffc98472fb357" iid="f6205582a42b4632995f8daf143115c8" creation-date="11/02/2024 06:49:39" order-index="2" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="183" y1="173" x2="283" y2="173" start-border-pos="0.375" end-border-pos="0.875" name-position="0,20">
+              <points>
+                <point x="183" y="173" />
+                <point x="283" y="173" />
+              </points>
+            </layout>
+            <relation from="e53766cef0c942d3a92996de58e8c8ec" from-iid="e740c73b2b304270bec60619e1889355" to="c0bc92d1f33747e79e14d183061d669b" to-iid="797de6cddff047f89f6a7917b1c9ff5b" />
+          </item>
+        </layer>
+      </diagram>
+      <diagram type="uml-object" id="p373d9e22feab4fbab3d92be45dcbe76e_442859556" name="ObjectDiagram1" order-index="2" expanded="true" overview-order-index="0" uid="" name-style="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author>Marie Crhaková</author>
+          </authors>
+          <description />
+          <creation-date>11/02/2024 06:55:56</creation-date>
+          <change-date>11/02/2024 10:55:09</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="38ae7f73c25945d4b69201799ad1f241" cid="ELEM006" type="text" name="Text3" style-class="Transparent" creator="" creation-date="11/02/2024 07:09:54">
+            <style class="Transparent" />
+            <drawing-text />
+          </item>
+          <item id="c1ee9bcd424d46649f41627c17e85959" cid="PROP003" type="property" name="y" owner="088cae4c60604cc08b4b34643a44b4a0" creator="" creation-date="11/02/2024 07:10:49" visibility="private">
+            <structural-feature type="Integer" type-id="Uml.Integer" />
+          </item>
+          <item id="f94282186d404d5c86d9c74d77461d8d" cid="C001" type="class" name="Mapa" creator="" creation-date="11/02/2024 06:56:06" visibility="undefined">
+            <operations>
+              <operation id="od9bce18990894b46b32e7dcbedbaff61217" cid="OP005" name="addAuto" creation-date="11/02/2024 07:07:25" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="pc853c3ff5bb84d999c6ea6f828aaf73a" name="Auto" type="" type-id="" creation-date="11/02/2024 07:07:46" />
+                </parameters>
+              </operation>
+              <operation id="obc283c8468e644adba80781e1edcedd710" cid="OP006" name="getAuto" creation-date="11/02/2024 07:07:53" type="Auto" type-id="Class:c0bc92d1f33747e79e14d183061d669b" visibility="public">
+                <parameters>
+                  <parameter id="pbadc250b60344554a8c8c01324f97e4b" name="int" type="" type-id="" creation-date="11/02/2024 07:08:34" />
+                </parameters>
+              </operation>
+              <operation id="ob87aa5e6371b42c79d132fea50ba57b7816" cid="OP007" name="removeAuto" creation-date="11/02/2024 07:08:38" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="pdb033f9197f141eda46096ff6fee93a7" name="int" type="" type-id="" creation-date="11/02/2024 07:08:55" />
+                </parameters>
+              </operation>
+              <operation id="o7b7e53df531648a891bdd59e0e7f1b8c777" cid="OP008" name="getPocetAut" creation-date="11/02/2024 07:08:58" type="Integer" type-id="Uml.Integer" visibility="public" />
+              <operation id="oc9a55ceb97674f72b1c8e2535e184393492" cid="OP009" name="vypisVsechnaAuta" creation-date="11/02/2024 07:09:30" type="" type-id="" visibility="public" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="45758ab7169445c3a34de8df0acd2ffb" cid="ELEM005" type="universal-connector" creator="" creation-date="11/02/2024 07:15:31" from="f94282186d404d5c86d9c74d77461d8d" to="1fb3fa5dd3b7441fb8e39e1be9220bb8">
+            <connector end-cap="arrow" />
+          </item>
+          <item id="5a2ed1914cb84e498692db754ecd88fb" cid="ELEM003" type="text" name="Text1" style-class="Transparent" creator="" creation-date="11/02/2024 07:05:52">
+            <style class="Transparent" />
+            <drawing-text />
+          </item>
+          <item id="6fa6949caf7a4d8688ea4798d677452c" cid="PROP002" type="property" name="x" owner="088cae4c60604cc08b4b34643a44b4a0" creator="" creation-date="11/02/2024 07:10:26" visibility="private">
+            <structural-feature type="Integer" type-id="Uml.Integer" />
+          </item>
+          <item id="68700db92bc8439b86b53f957de664d2" cid="PROP001" type="property" name="nazev" owner="088cae4c60604cc08b4b34643a44b4a0" creator="" creation-date="11/02/2024 07:10:00" visibility="private">
+            <structural-feature type="String" type-id="Uml.String" />
+          </item>
+          <item id="088cae4c60604cc08b4b34643a44b4a0" cid="C002" type="class" name="Auto" creator="" creation-date="11/02/2024 06:56:12" visibility="undefined">
+            <owned-items />
+            <attributes>
+              <attribute id="a8e0f895960fd4ea5b09927453eb8d5d8564" cid="PROP001" name="nazev" creation-date="11/02/2024 07:10:00" property-ref="68700db92bc8439b86b53f957de664d2" />
+              <attribute id="a082d7af983bb4ef4b1c27b7d319faad1463" cid="PROP002" name="x" creation-date="11/02/2024 07:10:26" property-ref="6fa6949caf7a4d8688ea4798d677452c" />
+              <attribute id="a243d398e57874e5c947a30d029ea12c5707" cid="PROP003" name="y" creation-date="11/02/2024 07:10:49" property-ref="c1ee9bcd424d46649f41627c17e85959" />
+            </attributes>
+            <operations>
+              <operation id="off23f5b262554bff92476ce3fb6d74b366" cid="OP001" name="getNazev" creation-date="11/02/2024 07:04:33" type="String" type-id="Uml.String" visibility="public" />
+              <operation id="oc798a62929f34297a39a1fa354b07dc8290" cid="OP002" name="getX" creation-date="11/02/2024 07:04:35" type="Integer" type-id="Uml.Integer" visibility="public" />
+              <operation id="oa120ccf41d6748508be0ab664b879c16488" cid="OP003" name="getY" creation-date="11/02/2024 07:04:35" type="Integer" type-id="Uml.Integer" visibility="public" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+        </abstract-items>
+        <layer id="731ad75fd1bb442ab6e4f246d0536053" name="Default" visible="true" enabled="true" locked="false">
+          <item id="f94282186d404d5c86d9c74d77461d8d" iid="e14095543e7f482392c6d770a841c5fe" show-fields="true" creation-date="11/02/2024 06:56:06" order-index="0" type="entity">
+            <layout ax="14" ay="88" awidth="140" aheight="160" x="14" y="88" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="5a2ed1914cb84e498692db754ecd88fb" iid="3a5fde903ec94190a146f5c02e996ecb" creation-date="11/02/2024 07:05:52" order-index="2" type="drawing-text">
+            <layout ax="263" ay="340" awidth="250" aheight="100" x="263" y="340" width="250" height="100" />
+          </item>
+          <item id="088cae4c60604cc08b4b34643a44b4a0" iid="52ad06fa12ee43dab2b474d77b511c88" show-fields="true" creation-date="11/02/2024 06:56:12" order-index="1" type="entity">
+            <layout ax="209" ay="91" awidth="140" aheight="163" x="209" y="91" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="38ae7f73c25945d4b69201799ad1f241" iid="e7c0db6db7d54c0b8da32f45edb4b0a8" creation-date="11/02/2024 07:09:54" order-index="3" type="drawing-text">
+            <layout ax="200" ay="248" awidth="250" aheight="100" x="200" y="248" width="250" height="100" />
+          </item>
+          <item id="45758ab7169445c3a34de8df0acd2ffb" iid="f56254af542c4f0e967c8f828a9605ee" creation-date="11/02/2024 07:15:31" order-index="5" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-to-fields="false" auto-path="" x1="154" y1="168" x2="199" y2="170" start-border-pos="0.375" end-border-pos="0.8818181991577149" start-local-pos="80" name-position="0,20">
+              <points>
+                <point x="154" y="168" />
+                <point x="199" y="170" />
+              </points>
+            </layout>
+            <relation from="f94282186d404d5c86d9c74d77461d8d" from-iid="e14095543e7f482392c6d770a841c5fe" to="1fb3fa5dd3b7441fb8e39e1be9220bb8" to-iid="6e015b2618a142178d1e77111eb288f2" />
+          </item>
+          <item id="1fb3fa5dd3b7441fb8e39e1be9220bb8" iid="6e015b2618a142178d1e77111eb288f2" container="088cae4c60604cc08b4b34643a44b4a0" container-iid="52ad06fa12ee43dab2b474d77b511c88" show-name="true" creation-date="11/02/2024 07:10:22" order-index="4" type="entity">
+            <layout name-position="0,10" name-anchor="bottom" border-side="Left" border-position="80" ax="199" ay="161" awidth="20" aheight="20" x="199" y="158" width="20" height="20" expanded="199,161,20,20" collapsed="0,0,0,0" />
+          </item>
+        </layer>
+      </diagram>
+      <diagram type="uml-object" id="p0a3e27fb4dc741fe97b166e23f21a6b4_963938277" name="ObjectDiagram2" order-index="3" overview-order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default" zoom="0.9">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author>Marie Crhaková</author>
+          </authors>
+          <description />
+          <creation-date>11/02/2024 08:46:07</creation-date>
+          <change-date>11/02/2024 09:31:39</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="c346632bb36e4926bf247f8ce2d64813" cid="ELEM008" type="universal-connector" creator="" creation-date="11/02/2024 08:51:19" from="80e1c775d3a14e45a08d9ab9ca751015" to="80e1c775d3a14e45a08d9ab9ca751015">
+            <style style-name="Custom Style" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" glow-color="#FFFFFF" accuracy="0.9">
+              <text-style type="name" color="#555555" font="Segoe UI;11.25;B" />
+              <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+              <text-style type="text" color="#555555" font="Segoe UI;9.75;" horizontal-alignment="left" />
+              <text-style type="tagged-value" color="#555555" font="Segoe UI;9.75;" />
+              <text-style type="stereotype" color="#555555" font="Segoe UI;9;I" />
+              <background type="solid" colors="#F2F2F2,#F2F2F2" />
+              <border color="#555555" width="2" />
+              <label-connector color="#80000000" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" glow-color="#FFFFFF" accuracy="0.9">
+                  <text-style type="name" color="#E9E9E9" font="Segoe UI;11.25;B" />
+                  <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+                  <text-style type="text" color="#E9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" />
+                  <text-style type="tagged-value" color="#E9E9E9" font="Segoe UI;9.75;" />
+                  <text-style type="stereotype" color="#E9E9E9" font="Segoe UI;9;I" />
+                  <background type="solid" colors="#203D85,#203D85" />
+                  <border color="#203D85" width="2" />
+                  <label-connector color="#80000000" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <connector end-cap="arrow" />
+          </item>
+          <item id="c4aa04f71f624f41940193cc945bfce9" cid="ELEM012" type="text" name="Text8" style-class="Transparent" creator="" creation-date="11/02/2024 08:55:01">
+            <style class="Transparent" />
+            <drawing-text>
+              <text>pravy</text>
+            </drawing-text>
+          </item>
+          <item id="7ff1344f24814164a16a78b4cda94add" cid="ELEM013" type="text" name="Text9" style-class="Transparent" creator="" creation-date="11/02/2024 08:55:41">
+            <style class="Transparent" />
+            <drawing-text>
+              <text>0...1</text>
+            </drawing-text>
+          </item>
+          <item id="f1110fc1918f4b51a3d94c931cfae107" cid="ELEM011" type="universal-connector" creator="" creation-date="11/02/2024 08:53:31" from="80e1c775d3a14e45a08d9ab9ca751015" to="80e1c775d3a14e45a08d9ab9ca751015">
+            <style style-name="Custom Style" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" glow-color="#FFFFFF" accuracy="0.9">
+              <text-style type="name" color="#555555" font="Segoe UI;11.25;B" />
+              <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+              <text-style type="text" color="#555555" font="Segoe UI;9.75;" horizontal-alignment="left" />
+              <text-style type="tagged-value" color="#555555" font="Segoe UI;9.75;" />
+              <text-style type="stereotype" color="#555555" font="Segoe UI;9;I" />
+              <background type="solid" colors="#F2F2F2,#F2F2F2" />
+              <border color="#555555" width="2" />
+              <label-connector color="#80000000" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" glow-color="#FFFFFF" accuracy="0.9">
+                  <text-style type="name" color="#E9E9E9" font="Segoe UI;11.25;B" />
+                  <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+                  <text-style type="text" color="#E9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" />
+                  <text-style type="tagged-value" color="#E9E9E9" font="Segoe UI;9.75;" />
+                  <text-style type="stereotype" color="#E9E9E9" font="Segoe UI;9;I" />
+                  <background type="solid" colors="#203D85,#203D85" />
+                  <border color="#203D85" width="2" />
+                  <label-connector color="#80000000" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <connector end-cap="arrow" />
+          </item>
+          <item id="80e1c775d3a14e45a08d9ab9ca751015" cid="C003" type="class" name="Adresar" creator="" creation-date="11/02/2024 08:46:11" visibility="undefined">
+            <style style-name="Custom Style" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" glow-color="#FFFFFF" accuracy="0.9">
+              <text-style type="name" color="#555555" font="Segoe UI;11.25;B" />
+              <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+              <text-style type="text" color="#555555" font="Segoe UI;9.75;" horizontal-alignment="left" />
+              <text-style type="tagged-value" color="#555555" font="Segoe UI;9.75;" />
+              <text-style type="stereotype" color="#555555" font="Segoe UI;9;I" />
+              <background type="solid" colors="#F2F2F2,#F2F2F2" />
+              <border color="#555555" width="2" />
+              <label-connector color="#80000000" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" glow-color="#FFFFFF" accuracy="0.9">
+                  <text-style type="name" color="#E9E9E9" font="Segoe UI;11.25;B" />
+                  <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+                  <text-style type="text" color="#E9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" />
+                  <text-style type="tagged-value" color="#E9E9E9" font="Segoe UI;9.75;" />
+                  <text-style type="stereotype" color="#E9E9E9" font="Segoe UI;9;I" />
+                  <background type="solid" colors="#203D85,#203D85" />
+                  <border color="#203D85" width="2" />
+                  <label-connector color="#80000000" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <operations>
+              <operation id="o2aaaed919da745589b700e535e765a87541" cid="OP010" name="getLevy" creation-date="11/02/2024 08:47:47" type="Adresar" type-id="Class:80e1c775d3a14e45a08d9ab9ca751015" visibility="public" />
+              <operation id="oa5c7b542444942df8d411062e3c655c7249" cid="OP011" name="setLevy" creation-date="11/02/2024 08:48:03" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="pace8cbab59ec4f379289847e9b00c5f0" name="Adresar" type="" type-id="" creation-date="11/02/2024 08:49:04" />
+                </parameters>
+              </operation>
+              <operation id="o2aa58e4842754b24a30a796494a85dd2335" cid="OP012" name="getPravy" creation-date="11/02/2024 08:49:33" type="Adresar" type-id="Class:80e1c775d3a14e45a08d9ab9ca751015" visibility="public" />
+              <operation id="oe3287ba6c5da45c6a0811312558bcc47783" cid="OP013" name="setPravy" creation-date="11/02/2024 08:49:57" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="p5c060dcefcc7412fa5a9ca057f6e7433" name="Adresar" type="" type-id="" creation-date="11/02/2024 08:50:17" />
+                </parameters>
+              </operation>
+            </operations>
+          </item>
+          <item id="9fdcb230e57842c28600c9acc35ff1d5" cid="ELEM010" type="text" name="Text7" style-class="Transparent" creator="" creation-date="11/02/2024 08:54:50">
+            <style class="Transparent" />
+            <drawing-text>
+              <text>levy</text>
+            </drawing-text>
+          </item>
+        </abstract-items>
+        <layer id="fd2c5dfc92844d3985138318789e21b9" name="Default" visible="true" enabled="true" locked="false">
+          <item id="80e1c775d3a14e45a08d9ab9ca751015" iid="264472c2596f45d8aee38961841d996f" show-fields="true" creation-date="11/02/2024 08:46:11" order-index="0" type="entity">
+            <layout ax="257" ay="147" awidth="140" aheight="160" x="257" y="147" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="c346632bb36e4926bf247f8ce2d64813" iid="89ffbe50175b41e4a60abec42091c33c" creation-date="11/02/2024 08:51:19" order-index="1" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="327" y1="147" x2="397" y2="200" start-border-pos="0.125" end-border-pos="0.3328125" start-local-pos="70" end-local-pos="53" name-position="0,20">
+              <points>
+                <point x="327" y="147" />
+                <point x="327" y="97" />
+                <point x="447" y="97" />
+                <point x="444" y="192" />
+                <point x="444" y="198" />
+                <point x="397" y="200" />
+              </points>
+            </layout>
+            <relation from="80e1c775d3a14e45a08d9ab9ca751015" from-iid="264472c2596f45d8aee38961841d996f" to="80e1c775d3a14e45a08d9ab9ca751015" to-iid="264472c2596f45d8aee38961841d996f" />
+          </item>
+          <item id="f1110fc1918f4b51a3d94c931cfae107" iid="d20cc026e06f481dbf8f61a6045379e1" creation-date="11/02/2024 08:53:31" order-index="2" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="327" y1="307" x2="397" y2="246" start-border-pos="0.625" end-border-pos="0.4046874940395355" start-local-pos="70" end-local-pos="99" name-position="0,20">
+              <points>
+                <point x="327" y="307" />
+                <point x="328" y="352" />
+                <point x="388" y="351" />
+                <point x="444" y="351" />
+                <point x="445" y="245" />
+                <point x="397" y="246" />
+              </points>
+            </layout>
+            <relation from="80e1c775d3a14e45a08d9ab9ca751015" from-iid="264472c2596f45d8aee38961841d996f" to="80e1c775d3a14e45a08d9ab9ca751015" to-iid="264472c2596f45d8aee38961841d996f" />
+          </item>
+          <item id="9fdcb230e57842c28600c9acc35ff1d5" iid="be430618ba824cc7ad599415ab48e119" creation-date="11/02/2024 08:54:50" order-index="3" type="drawing-text">
+            <layout ax="257" ay="62" awidth="250" aheight="100" x="257" y="62" width="250" height="100" />
+          </item>
+          <item id="c4aa04f71f624f41940193cc945bfce9" iid="6eba3c38c86a4a0ba6b1a6a4775311a5" creation-date="11/02/2024 08:55:01" order-index="4" type="drawing-text">
+            <layout ax="269" ay="291" awidth="250" aheight="100" x="269" y="291" width="250" height="100" />
+          </item>
+          <item id="7ff1344f24814164a16a78b4cda94add" iid="355e4048d94745b2afaffaf9a75629aa" creation-date="11/02/2024 08:55:41" order-index="5" type="drawing-text">
+            <layout ax="339" ay="62" awidth="250" aheight="100" x="339" y="62" width="250" height="100" />
+          </item>
+          <item id="17628124a01b4c4c9928e2503b146e8b" iid="8107f43ab32241fbb81511a07735b33d" creation-date="11/02/2024 08:55:41" order-index="0" type="drawing-text">
+            <layout ax="184" ay="62" awidth="250" aheight="100" x="184" y="62" width="250" height="100" />
+          </item>
+          <item id="99819c80189b49ae868a0848cc357a51" iid="8acfb8839f6b4135a5c3b9d1c57f9a9b" creation-date="11/02/2024 08:55:41" order-index="0" type="drawing-text">
+            <layout ax="339" ay="291" awidth="250" aheight="100" x="339" y="291" width="250" height="100" />
+          </item>
+          <item id="5d6941b107c9484a8e2ed761198c16a0" iid="34b458e8555a4c2f8dcf848a9430f262" creation-date="11/02/2024 08:55:41" order-index="0" type="drawing-text">
+            <layout ax="184" ay="291" awidth="250" aheight="100" x="184" y="291" width="250" height="100" />
+          </item>
+        </layer>
+      </diagram>
+      <diagram type="uml-class" id="pe02772a2a14541218976abbff84cef3a_416597250" name="ClassDiagram1" order-index="4" overview-order-index="2" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="0,-20">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author>Marie Crhaková</author>
+          </authors>
+          <description />
+          <creation-date>11/02/2024 10:55:25</creation-date>
+          <change-date>01/25/2025 11:42:58</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="b33e213eae3e4522915736878788f415" cid="PROP023" type="property" name="nazev" owner="21c0cf12b3934b4d81ee94c8cd8dfb9a" creator="" creation-date="12/30/2024 23:09:36" visibility="private">
+            <structural-feature type="String" type-id="Uml.String" />
+          </item>
+          <item id="31d5d6d09d534083aeb834cd8b089475" cid="ELEM014" type="text" name="Text10" style-class="Transparent" creator="" creation-date="11/02/2024 11:02:11">
+            <style class="Transparent" />
+            <drawing-text>
+              <text>n</text>
+            </drawing-text>
+          </item>
+          <item id="85cb21f6495b47f9b9cd1a0c1af5d1e1" cid="REL002" type="relationship" creator="" creation-date="11/02/2024 10:58:23" from="31d5d6d09d534083aeb834cd8b089475" to="6c0087cde50c4bdb980a475df8ce3685" visibility="package">
+            <owned-items />
+            <relation from="31d5d6d09d534083aeb834cd8b089475" to="6c0087cde50c4bdb980a475df8ce3685" derived="false">
+              <start-role id="umlar-105b4e87-dde5-4d80-9731-1f5cd7c25cf0" name="" navigability="" association-type="association" visibility="private" property-ref="f224f628a44b47319c939578ed5973a2" />
+              <end-role id="umlar-e2a979cc-a6c6-415d-92c2-36a71049c590" name="" navigability="yes" association-type="association" visibility="private" property-ref="14efbaed0b0143c489bf112c1ab2db1f" />
+            </relation>
+          </item>
+          <item id="21c0cf12b3934b4d81ee94c8cd8dfb9a" cid="C004" type="class" name="Uzel" creator="" creation-date="11/02/2024 10:55:39" visibility="undefined">
+            <owned-items />
+            <attributes>
+              <attribute id="a9f7db341e638471983e9bc278d757942167" cid="PROP022" name="uzel" creation-date="12/30/2024 23:09:33" property-ref="56afeca0781444a9b47ca46aab8b7806" />
+              <attribute id="ad8d281e0cd664683921483159101fbbe71" cid="PROP023" name="nazev" creation-date="12/30/2024 23:09:36" property-ref="b33e213eae3e4522915736878788f415" />
+            </attributes>
+            <operations>
+              <operation id="o05cbfd9aa34a456cbfe6c8fba4f59ef7922" cid="OP014" name="setUzel" creation-date="11/02/2024 10:56:27" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="pda370144219549dc80dab518d78eb552" name="Uzel" type="" type-id="" creation-date="11/02/2024 10:56:40" />
+                </parameters>
+              </operation>
+              <operation id="o7d6603379f5b435d8e030119964ede84216" cid="OP015" name="getUzel" creation-date="11/02/2024 10:56:46" type="Uzel" type-id="Class:21c0cf12b3934b4d81ee94c8cd8dfb9a" visibility="public" />
+              <operation id="obbc0f878de104ad0aaf9f5be7221bada399" cid="OP016" name="printUzel" creation-date="11/02/2024 10:57:47" type="" type-id="" visibility="public" />
+              <operation id="o610a854d803a4e84a258a3745216cac0614" cid="OP021" name="pridejSouseda" creation-date="12/30/2024 23:07:00" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="p201cfd0e84ec458c9f4f9ea9c95dfd0e" name="Uzel novySoused" type="" type-id="" creation-date="12/30/2024 23:07:51" />
+                </parameters>
+              </operation>
+              <operation id="o8f52cda393cf4a79901a05bed6ad1b15703" cid="OP022" name="VypisSousedy" creation-date="12/30/2024 23:07:12" type="" type-id="" visibility="public" />
+            </operations>
+          </item>
+          <item id="66309a97404f4e67a64dd58fb31eb2cf" cid="ELEM016" type="text" name="Text12" style-class="Transparent" creator="" creation-date="11/02/2024 11:02:26">
+            <style class="Transparent" />
+            <drawing-text>
+              <text>soused</text>
+            </drawing-text>
+          </item>
+          <item id="6c0087cde50c4bdb980a475df8ce3685" cid="ELEM015" type="text" name="Text11" style-class="Transparent" creator="" creation-date="11/02/2024 11:02:19">
+            <style class="Transparent" />
+            <drawing-text>
+              <text>n</text>
+            </drawing-text>
+          </item>
+          <item id="56afeca0781444a9b47ca46aab8b7806" cid="PROP022" type="property" name="uzel" owner="21c0cf12b3934b4d81ee94c8cd8dfb9a" creator="" creation-date="12/30/2024 23:09:33" visibility="private">
+            <structural-feature type="Uzel" type-id="Class:0fbeafae0fef42d9add9cc7ec1c3ecb4" />
+          </item>
+        </abstract-items>
+        <layer id="7cda490f660b4e78aa98ed1d974a0f80" name="Default" visible="true" enabled="true" locked="false">
+          <item id="21c0cf12b3934b4d81ee94c8cd8dfb9a" iid="65dcb657b5c94f158fc37720327ef5f2" show-fields="true" creation-date="11/02/2024 10:55:39" order-index="1" type="entity">
+            <layout ax="400" ay="120" awidth="220" aheight="210" x="400" y="120" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="85cb21f6495b47f9b9cd1a0c1af5d1e1" iid="7f05f43b3e4143e0ad66f40a41dfc8e0" creation-date="11/02/2024 10:58:23" order-index="2" type="relation">
+            <layout start-role-position="25,15" end-role-position="20,-20" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" start-auto-side="false" lock-start-point="true" lock-to-fields="false" auto-path="" x1="470" y1="120" x2="625" y2="140" start-border-pos="0.6099999994039536" end-border-pos="0.625" start-local-pos="140" end-local-pos="40" name-position="11,74">
+              <points>
+                <point x="470" y="120" />
+                <point x="470" y="50" />
+                <point x="600" y="50" />
+                <point x="660" y="50" />
+                <point x="660" y="140" />
+                <point x="625" y="140" />
+              </points>
+            </layout>
+            <relation from="31d5d6d09d534083aeb834cd8b089475" from-iid="d31b5a54fae9430ba51a645afd73a475" to="6c0087cde50c4bdb980a475df8ce3685" to-iid="7230e1e034fb4092802a1da0df3d0333" />
+          </item>
+          <item id="31d5d6d09d534083aeb834cd8b089475" iid="d31b5a54fae9430ba51a645afd73a475" creation-date="11/02/2024 11:02:11" order-index="3" type="drawing-text">
+            <layout ax="330" ay="30" awidth="250" aheight="90" x="330" y="30" width="250" height="100" />
+          </item>
+          <item id="6c0087cde50c4bdb980a475df8ce3685" iid="7230e1e034fb4092802a1da0df3d0333" creation-date="11/02/2024 11:02:19" order-index="4" type="drawing-text">
+            <layout ax="500" ay="50" awidth="250" aheight="90" x="500" y="50" width="250" height="90" />
+          </item>
+          <item id="66309a97404f4e67a64dd58fb31eb2cf" iid="893c7176e72f469c83f105bf6baa9bef" creation-date="11/02/2024 11:02:26" order-index="5" type="drawing-text">
+            <layout ax="480" ay="-20" awidth="250" aheight="100" x="480" y="-20" width="250" height="100" />
+          </item>
+        </layer>
+      </diagram>
+      <diagram type="uml-class" id="pcb520a704f85409dba4463c96e9065e1_100597709" name="ClassDiagram2" order-index="5" overview-order-index="3" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="-180,0">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author>Marie Crhaková</author>
+          </authors>
+          <description />
+          <creation-date>11/02/2024 12:08:02</creation-date>
+          <change-date>11/02/2024 12:11:08</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="f6a0975a4cf0456b9917d010269310dc" cid="PROP029" type="property" name="private int polomer" owner="ac36d963ec6c4eb28a9498e4055df878" creator="" creation-date="12/31/2024 09:27:53" visibility="private" />
+          <item id="371bfde5e78d4128bc7edc52c0ac7a77" cid="PROP009" type="property" name="private int delka" owner="ffaf478f88e540ce9f033f06af699c49" creator="" creation-date="11/02/2024 12:11:34" visibility="private" />
+          <item id="d5399f841a3e4738ab7bba24a9dd972d" cid="C006" type="class" name="Platno" creator="" creation-date="11/02/2024 12:08:22" visibility="undefined" />
+          <item id="939fd1f0e0fc43118969dd2ce3829ee0" cid="C008" type="class" name="Slozenina" creator="" creation-date="11/02/2024 12:08:31" visibility="undefined" />
+          <item id="d6752c76c3ec4bdaa0969490dc357680" cid="C005" type="class" name="GrObjekt" creator="" creation-date="11/02/2024 12:08:17" visibility="undefined">
+            <owned-items />
+            <attributes>
+              <attribute id="a0d8ca469e05049e5b1ffd2eed84c165a302" cid="PROP027" name="x" creation-date="12/31/2024 09:24:14" property-ref="b45a25ce3dea42bea389d9562ce70401" />
+              <attribute id="a500bbf69362e4245a827beade4d642fd898" cid="PROP028" name="y" creation-date="12/31/2024 09:24:14" property-ref="c93fe97a238d4b4db8835774cec9622c" />
+            </attributes>
+            <operations>
+              <operation id="o799c9b8bb7f640ee8c0c839979ccd60f55" cid="OP024" name="vykresli" creation-date="12/31/2024 09:24:17" type="" type-id="" visibility="public" />
+            </operations>
+          </item>
+          <item id="ffaf478f88e540ce9f033f06af699c49" cid="C009" type="class" name="Ctverec" creator="" creation-date="11/02/2024 12:11:08" visibility="undefined">
+            <owned-items />
+            <attributes>
+              <attribute id="a9f14ac25526543afba750db7cc322316431" cid="PROP009" name="private int delka" creation-date="11/02/2024 12:11:34" property-ref="371bfde5e78d4128bc7edc52c0ac7a77" />
+            </attributes>
+            <operations>
+              <operation id="o90f8515efe7148dab8720e1b6ae54438497" cid="OP025" name="vykresli" creation-date="12/31/2024 09:27:19" type="" type-id="" visibility="public" />
+            </operations>
+          </item>
+          <item id="ac36d963ec6c4eb28a9498e4055df878" cid="C007" type="class" name="Kruh" creator="" creation-date="11/02/2024 12:08:27" visibility="undefined">
+            <owned-items />
+            <attributes>
+              <attribute id="ab73407feaa0e40ebaa78b497fb4f67ff135" cid="PROP029" name="private int polomer" creation-date="12/31/2024 09:27:53" property-ref="f6a0975a4cf0456b9917d010269310dc" />
+            </attributes>
+            <operations>
+              <operation id="o04cfbb6397a044a1a2d410c4bda097f2323" cid="OP026" name="NewOperation1" creation-date="12/31/2024 09:27:58" type="" type-id="" visibility="public" />
+            </operations>
+          </item>
+          <item id="c93fe97a238d4b4db8835774cec9622c" cid="PROP028" type="property" name="y" owner="d6752c76c3ec4bdaa0969490dc357680" creator="" creation-date="12/31/2024 09:24:14" visibility="private" />
+          <item id="b45a25ce3dea42bea389d9562ce70401" cid="PROP027" type="property" name="x" owner="d6752c76c3ec4bdaa0969490dc357680" creator="" creation-date="12/31/2024 09:24:14" visibility="private" />
+        </abstract-items>
+        <layer id="f984c86d70454594be76d45243d6b624" name="Default" visible="true" enabled="true" locked="false">
+          <item id="d6752c76c3ec4bdaa0969490dc357680" iid="23579e43e3ce4d3f807966af797a3f1f" show-fields="true" creation-date="11/02/2024 12:08:17" order-index="0" type="entity">
+            <layout ax="280" ay="120" awidth="140" aheight="160" x="275" y="122" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="d5399f841a3e4738ab7bba24a9dd972d" iid="e7ce514b175048cf899ea8231d5caefa" show-fields="true" creation-date="11/02/2024 12:08:22" order-index="1" type="entity">
+            <layout ax="520" ay="120" awidth="140" aheight="160" x="519" y="120" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="ac36d963ec6c4eb28a9498e4055df878" iid="62cc5073cc8c4cefb46210352b193c39" show-fields="true" creation-date="11/02/2024 12:08:27" order-index="2" type="entity">
+            <layout ax="10" ay="490" awidth="140" aheight="160" x="10" y="490" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="939fd1f0e0fc43118969dd2ce3829ee0" iid="0dccb1719b7843788f11a821ca9a4a66" show-fields="true" creation-date="11/02/2024 12:08:31" order-index="3" type="entity">
+            <layout ax="590" ay="340" awidth="140" aheight="160" x="593" y="340" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="ffaf478f88e540ce9f033f06af699c49" iid="7bdbd91e4c8244249eed641f3e96bb85" show-fields="true" creation-date="11/02/2024 12:11:08" order-index="4" type="entity">
+            <layout ax="230" ay="500" awidth="220" aheight="160" x="233" y="500" width="220" height="160" />
+            <classifier />
+            <class />
+          </item>
+        </layer>
+      </diagram>
+      <diagram type="uml-class" id="p60f06ae7ced040ce9f0b8ef80a9f32de_261148119" name="ClassDiagram3" order-index="6" expanded="true" overview-order-index="4" uid="" name-style="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>12/30/2024 20:46:58</creation-date>
+          <change-date>12/30/2024 20:47:21</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="efd7640203164690a1ec4e28ff14a66c" veid="f224f628a44b47319c939578ed5973a2" cid="PROP011" type="property" owner="3e8725d065fd4e749d4a098fff344770" creator="" creation-date="11/02/2024 10:58:23" visibility="private" />
+          <item id="701a324ecd4742fcb96acb7399c3e605" veid="14efbaed0b0143c489bf112c1ab2db1f" cid="PROP012" type="property" owner="3e8725d065fd4e749d4a098fff344770" creator="" creation-date="11/02/2024 10:58:23" visibility="private" />
+        </abstract-items>
+        <layer id="b04f4c3e93ad49449843cfe5fd808d02" name="Default" visible="true" enabled="true" locked="false">
+          <item id="9400005fa5f2401c8f552a081a7f1596" iid="204271b6d0e5412f9dc0f5e5bde1d7d7" show-fields="true" creation-date="11/02/2024 10:55:39" order-index="0" type="entity">
+            <layout ax="400" ay="120" awidth="160" aheight="172" x="400" y="120" width="160" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="3e8725d065fd4e749d4a098fff344770" iid="c17f4558b38745719072f37aef265d1d" creation-date="11/02/2024 10:58:23" order-index="1" type="relation">
+            <layout start-role-position="25,15" end-role-position="20,-20" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="470" y1="120" x2="560" y2="140" start-border-pos="0.6099999994039536" end-border-pos="0.10000000149011612" start-local-pos="140" end-local-pos="100" name-position="10,80">
+              <points>
+                <point x="470" y="120" />
+                <point x="470" y="50" />
+                <point x="630" y="50" />
+                <point x="630" y="140" />
+                <point x="560" y="140" />
+              </points>
+            </layout>
+            <relation from="09b83d4b2d7a4ed6a473cfe614ee4dc8" from-iid="2d936e9d2c1a48c5a2029a1f9998d286" to="ed0dd1ce69d347809dd348fb09032bb2" to-iid="501d9a7424254f079e031327eadc9f4e" />
+          </item>
+          <item id="09b83d4b2d7a4ed6a473cfe614ee4dc8" iid="2d936e9d2c1a48c5a2029a1f9998d286" creation-date="11/02/2024 11:02:11" order-index="2" type="drawing-text">
+            <layout ax="330" ay="30" awidth="250" aheight="90" x="330" y="30" width="250" height="90" />
+          </item>
+          <item id="ed0dd1ce69d347809dd348fb09032bb2" iid="501d9a7424254f079e031327eadc9f4e" creation-date="11/02/2024 11:02:19" order-index="3" type="drawing-text">
+            <layout ax="460" ay="140" awidth="250" aheight="21" x="460" y="140" width="250" height="70" />
+          </item>
+          <item id="c0e855da447f4fc8b92bfa73198dc828" iid="18b921a2ee954d77880da5bd32e6ab62" creation-date="11/02/2024 11:02:26" order-index="4" type="drawing-text">
+            <layout ax="420" ay="-20" awidth="250" aheight="100" x="420" y="-20" width="250" height="100" />
+          </item>
+        </layer>
+      </diagram>
+      <diagram type="uml-class" id="pe935eb6e22914188bfa18231e3d65de4_756952070" name="ClassDiagram5" order-index="7" overview-order-index="5" uid="" name-style="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>12/30/2024 21:15:56</creation-date>
+          <change-date>01/25/2025 21:13:48</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="edb925294e5943c4aee7dc43bc6f1db7" cid="C013" type="class" name="Class13" creator="" creation-date="12/30/2024 21:17:31" visibility="undefined" />
+          <item id="4a7b25632f674fd0b2c3392566010f98" cid="C014" type="class" name="Class14" creator="" creation-date="12/30/2024 21:18:51" visibility="undefined" />
+        </abstract-items>
+        <layer id="b7c5ab24ae7140c39d590480a9438602" name="Default" visible="true" enabled="true" locked="false">
+          <item id="3372dac5ea2d4872a95609631eb1404c" iid="a85b55999037408b95ce65e175405cba" show-fields="true" creation-date="12/30/2024 21:16:27" order-index="0" type="entity">
+            <layout ax="670" ay="350" awidth="211.5" aheight="230.5" x="670" y="350" width="211.5" height="230.5" />
+            <classifier />
+            <class />
+          </item>
+        </layer>
+      </diagram>
+      <diagram type="uml-class" id="pecc08f404e8e4962970e437b7dfd2042_701643756" name="ClassDiagram6" order-index="8" overview-order-index="6" uid="" name-style="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>01/02/2025 12:02:48</creation-date>
+          <change-date>01/02/2025 12:36:33</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="22829c9e928b4b46ab24515a924d0d1b" cid="REL012" type="relationship" name="První položka" creator="" creation-date="01/02/2025 12:35:07" from="45e6f5235bdb4ffa93bad638a1fa7d6d" to="0fbeafae0fef42d9add9cc7ec1c3ecb4" visibility="package">
+            <owned-items />
+            <relation from="45e6f5235bdb4ffa93bad638a1fa7d6d" to="0fbeafae0fef42d9add9cc7ec1c3ecb4" derived="false">
+              <start-role id="umlar-4fbfe776-bf26-43a0-b03e-b47b56849c23" name="" navigability="" association-type="association" visibility="private" property-ref="750c439558ed4811a326030fefadcbe6" />
+              <end-role id="umlar-b726c78f-46ee-4c58-a88b-c29f00a4b0cb" name="" navigability="yes" association-type="association" visibility="private" property-ref="4fcd2d2b0ec041adbd42c7f5b43e214d" />
+            </relation>
+          </item>
+          <item id="d7f3ab1f91524fd1b807de321145e948" cid="PROP035" type="property" name="int data" owner="0fbeafae0fef42d9add9cc7ec1c3ecb4" creator="" creation-date="01/02/2025 12:04:01" visibility="private" />
+          <item id="183133084a7249dd95da422ac7de24fe" cid="REL014" type="relationship" name="0 .. 1" creator="" creation-date="01/02/2025 12:35:28" from="0fbeafae0fef42d9add9cc7ec1c3ecb4" to="0fbeafae0fef42d9add9cc7ec1c3ecb4" visibility="package">
+            <owned-items />
+            <relation from="0fbeafae0fef42d9add9cc7ec1c3ecb4" to="0fbeafae0fef42d9add9cc7ec1c3ecb4" derived="false">
+              <start-role id="umlar-b86d550e-a898-4cda-a22c-394082d898b4" name="" navigability="" association-type="association" visibility="private" property-ref="d756dff89192465086ee93508261f851" />
+              <end-role id="umlar-6806b67c-831f-4876-aea4-adeefb8b17a4" name="" navigability="yes" association-type="association" visibility="private" property-ref="720dad17149147aea5bd5092bd3c0d6f" />
+            </relation>
+          </item>
+          <item id="45e6f5235bdb4ffa93bad638a1fa7d6d" cid="C015" type="class" name="MujSeznam" creator="" creation-date="01/02/2025 12:03:04" visibility="undefined">
+            <operations>
+              <operation id="o7e540c1110054005880f6424642e6f94954" cid="OP027" name="pridejNaZacatek" creation-date="01/02/2025 12:03:53" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="pa41681e56ecd4ec7a62276bf5d3df121" name="int hodnota" type="" type-id="" creation-date="01/02/2025 12:07:39" />
+                </parameters>
+              </operation>
+              <operation id="o06f9b912ca18475a9c087a39dac37ed8895" cid="OP028" name="odstranPrvni" creation-date="01/02/2025 12:03:54" type="" type-id="" visibility="public" />
+              <operation id="o634d45e00c884e68921ddbaa71dd5dff290" cid="OP029" name="obsahuje" creation-date="01/02/2025 12:03:55" type="boolean" type-id="boolean" visibility="public">
+                <parameters>
+                  <parameter id="pbc30bb9bc24e4e61b463f219d6e8f301" name="int" type="" type-id="" creation-date="01/02/2025 12:08:35" />
+                </parameters>
+              </operation>
+            </operations>
+          </item>
+          <item id="0fbeafae0fef42d9add9cc7ec1c3ecb4" cid="C016" type="class" name="Uzel" creator="" creation-date="01/02/2025 12:03:07" visibility="undefined">
+            <owned-items />
+            <attributes>
+              <attribute id="a775ecad5aafb40fd88ec064aa7048685188" cid="PROP035" name="int data" creation-date="01/02/2025 12:04:01" property-ref="d7f3ab1f91524fd1b807de321145e948" />
+            </attributes>
+            <operations>
+              <operation id="od9d2b6c5e9814bf4a7ae775037a4c71c724" cid="OP030" name="getData" creation-date="01/02/2025 12:04:04" type="data" type-id="Class:0bdadabc0cfb47608828562be413ea52" visibility="public" />
+              <operation id="o0e495c1c2ab74975aee97c5788a68f4b239" cid="OP031" name="setData" creation-date="01/02/2025 12:04:05" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="pbafef80f3a444803acf6afeb878ffed4" name="int data" type="" type-id="" creation-date="01/02/2025 12:05:43" />
+                </parameters>
+              </operation>
+              <operation id="o65d7bcd1a58644e4af1bfa95a6317be4727" cid="OP032" name="getDalsi" creation-date="01/02/2025 12:04:05" type="dalsi" type-id="dalsi" visibility="public" />
+              <operation id="o00be7e58fcb34b268df64eab0b1f13e8204" cid="OP033" name="setDalsi" creation-date="01/02/2025 12:04:07" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="p6164c57b221f4231be773e36ff448ef1" name="Uzel dalsi" type="" type-id="" creation-date="01/02/2025 12:06:18" />
+                </parameters>
+              </operation>
+            </operations>
+          </item>
+        </abstract-items>
+        <layer id="2dc3147fb46a47189d7b70da81a34bb1" name="Default" visible="true" enabled="true" locked="false">
+          <item id="45e6f5235bdb4ffa93bad638a1fa7d6d" iid="1fc920ddf90743d59098e128b3ee54f2" show-fields="true" creation-date="01/02/2025 12:03:04" order-index="0" type="entity">
+            <layout ax="40" ay="140" awidth="210" aheight="160" x="44" y="142" width="210" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="0fbeafae0fef42d9add9cc7ec1c3ecb4" iid="7a2eeda4f6334190ac6dae20e325fc40" show-fields="true" creation-date="01/02/2025 12:03:07" order-index="1" type="entity">
+            <layout ax="460" ay="130" awidth="140" aheight="160" x="460" y="130" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="22829c9e928b4b46ab24515a924d0d1b" iid="b238e1c3b2b44b08bc95ae8d798ebc6c" creation-date="01/02/2025 12:35:07" order-index="2" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="250" y1="220" x2="460" y2="220" start-border-pos="0.375" end-border-pos="0.859375" start-local-pos="80" end-local-pos="90" name-position="0,20">
+              <points>
+                <point x="250" y="220" />
+                <point x="460" y="220" />
+              </points>
+            </layout>
+            <relation from="45e6f5235bdb4ffa93bad638a1fa7d6d" from-iid="1fc920ddf90743d59098e128b3ee54f2" to="0fbeafae0fef42d9add9cc7ec1c3ecb4" to-iid="7a2eeda4f6334190ac6dae20e325fc40" />
+          </item>
+          <item id="183133084a7249dd95da422ac7de24fe" iid="5385679bd4f641949a4c806eef78af14" creation-date="01/02/2025 12:35:28" order-index="3" type="relation">
+            <layout start-role-position="25,15" end-role-position="40,-30" start-multiplicity-position="25,-15" end-multiplicity-position="-100,100" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="600" y1="210" x2="530" y2="130" start-border-pos="0.375" end-border-pos="0.125" start-local-pos="80" end-local-pos="70" name-position="40,100">
+              <points>
+                <point x="600" y="210" />
+                <point x="650" y="210" />
+                <point x="650" y="80" />
+                <point x="530" y="80" />
+                <point x="530" y="130" />
+              </points>
+            </layout>
+            <relation from="0fbeafae0fef42d9add9cc7ec1c3ecb4" from-iid="7a2eeda4f6334190ac6dae20e325fc40" to="0fbeafae0fef42d9add9cc7ec1c3ecb4" to-iid="7a2eeda4f6334190ac6dae20e325fc40" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>
